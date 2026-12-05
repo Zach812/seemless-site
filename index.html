@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Seemless — your AirPods, at home on Windows</title>
+  <meta name="description" content="Seemless hands your AirPods between your Windows PC and your iPhone: connects when you press play, pauses when you take them off, resumes when you put them back on.">
+  <meta property="og:title" content="Seemless — your AirPods, at home on Windows">
+  <meta property="og:description" content="Automatic switching, head detection and quiet, native-feeling notifications for AirPods on Windows.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top"><img src="favicon.svg" alt="" width="22" height="22"> Seemless</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#install">Install</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-cta" href="https://github.com/Zach812/seemless-releases/releases/latest/download/Seemless-Setup.exe">Download</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">For Windows 10 and 11</p>
+        <h1>Your AirPods,<br>at home on Windows.</h1>
+        <p class="lede">Press play and they connect. Take them off and it pauses. Put them back on and it picks up where you left off. Seemless brings the handoff you know from your iPhone to your PC.</p>
+        <div class="cta">
+          <a class="button" id="download" href="https://github.com/Zach812/seemless-releases/releases/latest/download/Seemless-Setup.exe">
+            Download for Windows
+          </a>
+          <p class="meta" id="release-meta">Free · 2 MB · No account</p>
+        </div>
+      </div>
+
+      <div class="hero-demo" aria-hidden="true">
+        <div class="screen">
+          <div class="toast" id="demo-toast">
+            <div class="toast-icon">
+              <svg viewBox="0 0 48 48"><path d="M10 26a14 14 0 0 1 28 0" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><rect x="6" y="24" width="10" height="16" rx="5" fill="currentColor"/><rect x="32" y="24" width="10" height="16" rx="5" fill="currentColor"/></svg>
+            </div>
+            <div>
+              <p class="toast-title" id="demo-title">AirPods Max · 90–99%</p>
+              <p class="toast-text" id="demo-text">Connected</p>
+            </div>
+          </div>
+          <div class="desk"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <h2>Everything happens on its own.</h2>
+      <div class="grid">
+        <article>
+          <h3>Connects when you press play</h3>
+          <p>Start a video or a song and your AirPods move to the PC, even when your iPhone had them. Notification sounds never pull them over.</p>
+        </article>
+        <article>
+          <h3>Pauses when you take them off</h3>
+          <p>The sound fades out, your video pauses, and the laptop speakers take over. Put them back on and it fades back in where you left off.</p>
+        </article>
+        <article>
+          <h3>Hands them back to your iPhone</h3>
+          <p>When your phone takes the AirPods, Seemless lets go cleanly. Nothing starts blaring from the laptop speakers.</p>
+        </article>
+        <article>
+          <h3>Speakers and mic, handled</h3>
+          <p>Your AirPods become the default speaker and microphone when they connect. When they leave, everything switches back to the laptop.</p>
+        </article>
+        <article>
+          <h3>Quiet, native-feeling notifications</h3>
+          <p>A small banner slides in to say what happened and how much battery is left, then gets out of the way.</p>
+        </article>
+        <article>
+          <h3>Light and private</h3>
+          <p>One small app in your system tray. No account, no telemetry. Everything runs on your PC.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="install" class="install">
+      <h2>Install in a minute.</h2>
+      <ol class="steps">
+        <li>
+          <h3>Pair your AirPods with Windows</h3>
+          <p>Settings → Bluetooth &amp; devices → Add device. You only do this once.</p>
+        </li>
+        <li>
+          <h3>Run Seemless-Setup.exe</h3>
+          <p>No admin rights needed. Windows may show <em>“Windows protected your PC”</em> because the app isn't code-signed yet: choose <strong>More info → Run anyway</strong>.</p>
+        </li>
+        <li>
+          <h3>Press play</h3>
+          <p>Seemless lives in the system tray. Double-click its icon for settings: your device name, automatic connect, head detection and start with Windows.</p>
+        </li>
+      </ol>
+
+      <div class="shortcuts">
+        <h3>Keyboard shortcuts</h3>
+        <dl>
+          <div><dt><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>A</kbd></dt><dd>Connect</dd></div>
+          <div><dt><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>X</kbd></dt><dd>Hand back to your iPhone</dd></div>
+          <div><dt><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>H</kbd></dt><dd>Head detection on / off</dd></div>
+          <div><dt><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>A</kbd></dt><dd>Force a reconnect</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="faq" class="faq">
+      <h2>Questions</h2>
+      <details>
+        <summary>Which AirPods work?</summary>
+        <p>Right now Seemless is built for AirPods Max (2nd generation): automatic connect, head detection and battery level all read what they broadcast. Other AirPods can connect with the shortcut, and full support for more models is on the way.</p>
+      </details>
+      <details>
+        <summary>What do I need?</summary>
+        <p>Windows 10 (version 1809 or later) or Windows 11, and a PC with Bluetooth. Nothing else to install: Seemless uses only what comes with Windows.</p>
+      </details>
+      <details>
+        <summary>Why does Windows warn me when I run the installer?</summary>
+        <p>Windows shows that warning for apps that aren't code-signed yet. You can check that your download is the genuine one: its SHA-256 checksum is published with every release<span id="faq-hash"></span>. In PowerShell: <code>Get-FileHash .\Seemless-Setup.exe</code>.</p>
+      </details>
+      <details>
+        <summary>Where does the download come from?</summary>
+        <p>Straight from the project's <a href="https://github.com/Zach812/seemless-releases/releases">GitHub releases</a>, built automatically from the source code. This site never hosts the file itself.</p>
+      </details>
+      <details>
+        <summary>Why does the sound sometimes drop to call quality?</summary>
+        <p>When an app like Discord or Teams uses the AirPods microphone, Bluetooth switches the headphones to a call mode with lower sound quality. That's how Bluetooth headphones work on every PC; it returns to full quality when the app stops using the mic.</p>
+      </details>
+      <details>
+        <summary>How do I uninstall it?</summary>
+        <p>Settings → Apps → Installed apps → Seemless → Uninstall.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p><a href="https://github.com/Zach812/seemless-releases/releases">Releases</a> · <span id="footer-version">Seemless</span></p>
+    <p class="fine">AirPods and iPhone are trademarks of Apple Inc. Seemless is an independent app and is not affiliated with or endorsed by Apple.</p>
+  </footer>
+</body>
+</html>
