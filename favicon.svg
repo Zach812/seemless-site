@@ -1,7 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <!-- Same mark as the app icon (seemless/art/icon.svg) -->
-  <rect x="8" y="8" width="240" height="240" rx="56" fill="#0071e3"/>
-  <path d="M68 142 C68 58 188 58 188 142" fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round"/>
-  <rect x="46" y="128" width="46" height="76" rx="22" fill="#ffffff"/>
-  <rect x="164" y="128" width="46" height="76" rx="22" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fc3ff"/><stop offset="1" stop-color="#0a5cff"/></linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3ecff"/></linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#tile)"/>
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#sheen)"/>
+  <g transform="translate(128 134) scale(.86) translate(-128 -140)">
+    <path d="M60 142 C60 50 196 50 196 142" fill="none" stroke="#ffffff" stroke-width="26"/>
+    <path d="M72 138 C72 70 184 70 184 138" fill="none" stroke="#bfe3ff" stroke-width="10" opacity=".9"/>
+    <rect x="56" y="132" width="8" height="22" rx="3" fill="#dce9ff"/>
+    <rect x="192" y="132" width="8" height="22" rx="3" fill="#dce9ff"/>
+    <rect x="74" y="156" width="26" height="68" rx="13" fill="#9fcbff"/>
+    <rect x="156" y="156" width="26" height="68" rx="13" fill="#9fcbff"/>
+    <rect x="30" y="150" width="60" height="82" rx="26" fill="url(#cup)"/>
+    <rect x="166" y="150" width="60" height="82" rx="26" fill="url(#cup)"/>
+  </g>
 </svg>
