@@ -196,3 +196,11 @@ section.devices { max-width: none; background: var(--bg-soft); }
   .toast, .toast.show, .toast.hide { animation: none; transform: translate(-50%, 0); opacity: 1; }
   .button { transition: none; }
 }
+
+/* ---------- keyboard shortcut ---------- */
+.shortcut { margin-top: 56px; display: flex; gap: 28px; align-items: center; background: var(--bg-soft); border-radius: var(--radius); padding: 28px 32px; }
+.shortcut .keys { flex: none; display: flex; gap: 6px; }
+.shortcut .keys kbd { font-size: 20px; padding: 10px 14px; border-radius: 10px; background: var(--card); }
+.shortcut h3 { font-size: 19px; margin-bottom: 8px; }
+.shortcut p { color: var(--muted); }
+@media (max-width: 700px) { .shortcut { flex-direction: column; align-items: flex-start; } }
