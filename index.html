@@ -6,10 +6,10 @@
   <meta http-equiv="Content-Security-Policy"
         content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Seemless — your AirPods, at home on Windows</title>
-  <meta name="description" content="Seemless hands your AirPods between your Windows PC and your iPhone: connects when you press play, pauses when you take them off, resumes when you put them back on.">
-  <meta property="og:title" content="Seemless — your AirPods, at home on Windows">
-  <meta property="og:description" content="Automatic switching, head detection and quiet, native-feeling notifications for AirPods on Windows.">
+  <title>Seemless — your AirPods and Beats, at home on Windows</title>
+  <meta name="description" content="Seemless hands your AirPods and Beats between your Windows PC and your iPhone: connects when you press play, pauses when you take them off, resumes when you put them back on.">
+  <meta property="og:title" content="Seemless — your AirPods and Beats, at home on Windows">
+  <meta property="og:description" content="Automatic switching, head detection and quiet, native-feeling notifications for AirPods and Beats on Windows.">
   <link rel="icon" href="favicon.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
   <script src="site.js" defer></script>
@@ -18,6 +18,7 @@
   <header class="nav">
     <a class="brand" href="#top"><img src="favicon.png" alt="" width="22" height="22"> Seemless</a>
     <nav>
+      <a href="#devices">Devices</a>
       <a href="#features">Features</a>
       <a href="#install">Install</a>
       <a href="#faq">FAQ</a>
@@ -29,7 +30,7 @@
     <section class="hero">
       <div class="hero-text">
         <p class="eyebrow">For Windows 10 and 11</p>
-        <h1>Your AirPods,<br>at home on Windows.</h1>
+        <h1>Your AirPods and Beats,<br>at home on Windows.</h1>
         <p class="lede">Press play and they connect. Take them off and it pauses. Put them back on and it picks up where you left off. Seemless brings the handoff you know from your iPhone to your PC.</p>
         <div class="cta">
           <a class="button" id="download" href="https://github.com/Zach812/seemless-releases/releases/latest/download/Seemless-Setup.exe">
@@ -37,6 +38,10 @@
           </a>
           <p class="meta" id="release-meta">Free · 2 MB · No account</p>
         </div>
+        <a class="works-with" href="#devices">
+          <span class="works-icons"><img src="devices/max.png" alt="" width="34" height="34"><img src="devices/airpods.png" alt="" width="34" height="34"><img src="devices/fitpro.png" alt="" width="34" height="34"></span>
+          Works with AirPods Max, AirPods Pro, AirPods and Beats →
+        </a>
       </div>
 
       <div class="hero-demo" aria-hidden="true">
@@ -53,12 +58,46 @@
       </div>
     </section>
 
+    <section id="devices" class="devices">
+      <div class="wrap">
+        <h2>Works with your headphones.</h2>
+        <p class="section-lede">Seemless finds the AirPods and Beats already paired with your PC. Choose one when you first open it, and it shows the right picture and reads the right signals for that model.</p>
+        <div class="device-grid">
+          <article class="device">
+            <img src="devices/max.png" alt="" width="128" height="128">
+            <h3>AirPods Max</h3>
+            <span class="badge full">Full support</span>
+            <ul><li>Connects when you press play</li><li>Pauses when you take them off</li><li>Battery level</li></ul>
+          </article>
+          <article class="device">
+            <img src="devices/fitpro.png" alt="" width="128" height="128">
+            <h3>Beats Fit Pro</h3>
+            <span class="badge beta">Beta</span>
+            <ul><li>Connects when you press play</li><li>Pauses when both buds come out</li><li>Battery level</li></ul>
+          </article>
+          <article class="device">
+            <img src="devices/airpods.png" alt="" width="128" height="128">
+            <h3>AirPods Pro &amp; AirPods</h3>
+            <span class="badge beta">Beta</span>
+            <ul><li>Connects when you press play</li><li>Pauses when both buds come out</li><li>Battery level</li></ul>
+          </article>
+          <article class="device">
+            <img src="devices/headphones.png" alt="" width="128" height="128">
+            <h3>More Beats</h3>
+            <span class="badge basic">Beta</span>
+            <ul><li>Studio Buds, Powerbeats Pro</li><li>Studio Pro, Studio3, Solo Pro</li><li>Wear detection where the model has it</li></ul>
+          </article>
+        </div>
+        <p class="fine-note"><strong>Full support</strong> is tested on real hardware every release. <strong>Beta</strong> models use the same Bluetooth signals and are still being tested. Other Bluetooth headphones keep working through Windows as usual; Seemless just doesn't manage them.</p>
+      </div>
+    </section>
+
     <section id="features" class="features">
       <h2>Everything happens on its own.</h2>
       <div class="grid">
         <article>
           <h3>Connects when you press play</h3>
-          <p>Start a video or a song and your AirPods move to the PC, even when your iPhone had them. Notification sounds never pull them over.</p>
+          <p>Start a video or a song and your headphones move to the PC, even when your iPhone had them. Notification sounds never pull them over.</p>
         </article>
         <article>
           <h3>Pauses when you take them off</h3>
@@ -66,11 +105,11 @@
         </article>
         <article>
           <h3>Hands them back to your iPhone</h3>
-          <p>When your phone takes the AirPods, Seemless lets go cleanly. Nothing starts blaring from the laptop speakers.</p>
+          <p>When your phone takes them back, Seemless lets go cleanly. Nothing starts blaring from the laptop speakers.</p>
         </article>
         <article>
           <h3>Speakers and mic, handled</h3>
-          <p>Your AirPods become the default speaker and microphone when they connect. When they leave, everything switches back to the laptop.</p>
+          <p>Your headphones become the default speaker and microphone when they connect. When they leave, everything switches back to the laptop.</p>
         </article>
         <article>
           <h3>Quiet, native-feeling notifications</h3>
@@ -87,7 +126,7 @@
       <h2>Install in a minute.</h2>
       <ol class="steps">
         <li>
-          <h3>Pair your AirPods with Windows</h3>
+          <h3>Pair your headphones with Windows</h3>
           <p>Settings → Bluetooth &amp; devices → Add device. You only do this once.</p>
         </li>
         <li>
@@ -95,27 +134,21 @@
           <p>No admin rights needed. Windows may show <em>“Windows protected your PC”</em> because the app isn't code-signed yet: choose <strong>More info → Run anyway</strong>.</p>
         </li>
         <li>
-          <h3>Press play</h3>
-          <p>Seemless lives in the system tray. Double-click its icon for settings: your device name, automatic connect, head detection and start with Windows.</p>
+          <h3>Follow the welcome tour</h3>
+          <p>A short walkthrough shows what Seemless does and lists your paired AirPods and Beats. Choose yours, pick how it should behave, and press play. Afterwards it lives in the system tray: double-click its icon to change anything.</p>
         </li>
       </ol>
-
-      <div class="shortcuts">
-        <h3>Keyboard shortcuts</h3>
-        <dl>
-          <div><dt><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>A</kbd></dt><dd>Connect</dd></div>
-          <div><dt><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>X</kbd></dt><dd>Hand back to your iPhone</dd></div>
-          <div><dt><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>H</kbd></dt><dd>Head detection on / off</dd></div>
-          <div><dt><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>A</kbd></dt><dd>Force a reconnect</dd></div>
-        </dl>
-      </div>
     </section>
 
     <section id="faq" class="faq">
       <h2>Questions</h2>
       <details>
-        <summary>Which AirPods work?</summary>
-        <p>Right now Seemless is built for AirPods Max (2nd generation): automatic connect, head detection and battery level all read what they broadcast. Other AirPods can connect with the shortcut, and full support for more models is on the way.</p>
+        <summary>Which headphones work?</summary>
+        <p>AirPods Max have full support. Beats Fit Pro, AirPods Pro, AirPods and other Beats are in beta: see <a href="#devices">supported devices</a>. Seemless lists the ones paired with your PC and you choose which one it manages; you can switch any time in settings.</p>
+      </details>
+      <details>
+        <summary>Are there keyboard shortcuts?</summary>
+        <p>No, there's nothing to remember. Press play and your headphones connect. Everything else is in the tray menu (right-click the Seemless icon): connect, disconnect, the welcome tour, diagnostics and exit.</p>
       </details>
       <details>
         <summary>What do I need?</summary>
@@ -131,7 +164,7 @@
       </details>
       <details>
         <summary>Why does the sound sometimes drop to call quality?</summary>
-        <p>When an app like Discord or Teams uses the AirPods microphone, Bluetooth switches the headphones to a call mode with lower sound quality. That's how Bluetooth headphones work on every PC; it returns to full quality when the app stops using the mic.</p>
+        <p>When an app like Discord or Teams uses the headphones' microphone, Bluetooth switches the headphones to a call mode with lower sound quality. That's how Bluetooth headphones work on every PC; it returns to full quality when the app stops using the mic.</p>
       </details>
       <details>
         <summary>How do I uninstall it?</summary>
@@ -142,7 +175,7 @@
 
   <footer>
     <p><a href="https://github.com/Zach812/seemless-releases/releases">Releases</a> · <span id="footer-version">Seemless</span></p>
-    <p class="fine">AirPods and iPhone are trademarks of Apple Inc. Seemless is an independent app and is not affiliated with or endorsed by Apple.</p>
+    <p class="fine">AirPods, AirPods Pro, AirPods Max, iPhone, Beats, Beats Fit Pro, Powerbeats and Beats Studio are trademarks of Apple Inc., registered in the U.S. and other countries. Seemless is an independent app and is not affiliated with, sponsored or endorsed by Apple Inc. Product names are used only to describe compatibility; the pictures are original illustrations, not product photos.</p>
     <p class="fine">Headphones illustration: <a href="https://www.freepik.com">Freepik</a></p>
   </footer>
 </body>
