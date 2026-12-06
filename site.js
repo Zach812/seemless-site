@@ -38,10 +38,10 @@
   if (!toast) return;
   var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var steps = [
-    ["AirPods Max · 90–99%", "Connected"],
-    ["AirPods Max · 90–99%", "Paused"],
-    ["AirPods Max · 90–99%", "Resumed"],
-    ["AirPods Max", "Moved to another device"]
+    ["Headphones · 90–99%", "Connected"],
+    ["Headphones · 90–99%", "Paused"],
+    ["Headphones · 90–99%", "Resumed"],
+    ["Headphones", "Moved to another device"]
   ];
   var i = 0;
 

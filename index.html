@@ -6,10 +6,10 @@
   <meta http-equiv="Content-Security-Policy"
         content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Seemless — your AirPods and Beats, at home on Windows</title>
-  <meta name="description" content="Seemless hands your AirPods and Beats between your Windows PC and your iPhone: connects when you press play, pauses when you take them off, resumes when you put them back on.">
-  <meta property="og:title" content="Seemless — your AirPods and Beats, at home on Windows">
-  <meta property="og:description" content="Automatic switching, head detection and quiet, native-feeling notifications for AirPods and Beats on Windows.">
+  <title>Seemless — your wireless headphones, at home on Windows</title>
+  <meta name="description" content="Seemless hands your wireless earbuds and headphones between your Windows PC and your phone: connects when you press play, pauses when you take them off, resumes when you put them back on.">
+  <meta property="og:title" content="Seemless — your wireless headphones, at home on Windows">
+  <meta property="og:description" content="Automatic switching, head detection and quiet, native-feeling notifications for wireless earbuds and headphones on Windows.">
   <link rel="icon" href="favicon.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
   <script src="site.js" defer></script>
@@ -30,8 +30,8 @@
     <section class="hero">
       <div class="hero-text">
         <p class="eyebrow">For Windows 10 and 11</p>
-        <h1>Your AirPods and Beats,<br>at home on Windows.</h1>
-        <p class="lede">Press play and they connect. Take them off and it pauses. Put them back on and it picks up where you left off. Seemless brings the handoff you know from your iPhone to your PC.</p>
+        <h1>Your wireless headphones,<br>at home on Windows.</h1>
+        <p class="lede">Press play and they connect. Take them off and it pauses. Put them back on and it picks up where you left off. Seemless brings the handoff you know from your phone to your PC.</p>
         <div class="cta">
           <a class="button" id="download" href="https://github.com/Zach812/seemless-releases/releases/latest/download/Seemless-Setup.exe">
             Download for Windows
@@ -39,8 +39,8 @@
           <p class="meta" id="release-meta">Free · 2 MB · No account</p>
         </div>
         <a class="works-with" href="#devices">
-          <span class="works-icons"><img src="devices/max.png" alt="" width="34" height="34"><img src="devices/airpodspro.svg" alt="" width="34" height="34"><img src="devices/fitpro.png" alt="" width="34" height="34"></span>
-          Works with AirPods Max, AirPods Pro, AirPods and Beats →
+          <span class="works-icons"><img src="devices/overear.png" alt="" width="34" height="34"><img src="devices/stem.svg" alt="" width="34" height="34"><img src="devices/sport.png" alt="" width="34" height="34"></span>
+          Works with popular wireless earbuds and over-ear headphones →
         </a>
       </div>
 
@@ -49,7 +49,7 @@
           <div class="toast" id="demo-toast">
             <div class="toast-icon"><img src="favicon.png" alt="" width="40" height="40"></div>
             <div>
-              <p class="toast-title" id="demo-title">AirPods Max · 90–99%</p>
+              <p class="toast-title" id="demo-title">Headphones · 90–99%</p>
               <p class="toast-text" id="demo-text">Connected</p>
             </div>
           </div>
@@ -61,34 +61,34 @@
     <section id="devices" class="devices">
       <div class="wrap">
         <h2>Works with your headphones.</h2>
-        <p class="section-lede">Seemless finds the AirPods and Beats already paired with your PC. Choose one when you first open it, and it shows the right picture and reads the right signals for that model.</p>
+        <p class="section-lede">Seemless works with popular wireless earbuds and headphones that announce their status over Bluetooth. It finds the compatible ones already paired with your PC: choose one when you first open it, and it shows the right picture and reads the right signals for that model.</p>
         <div class="device-grid">
           <article class="device">
-            <img src="devices/max.png" alt="" width="128" height="128">
-            <h3>AirPods Max</h3>
+            <img src="devices/overear.png" alt="" width="128" height="128">
+            <h3>Over-ear headphones</h3>
             <span class="badge full">Full support</span>
             <ul><li>Connects when you press play</li><li>Pauses when you take them off</li><li>Battery level</li></ul>
           </article>
           <article class="device">
-            <img src="devices/fitpro.png" alt="" width="128" height="128">
-            <h3>Beats Fit Pro</h3>
+            <img src="devices/sport.png" alt="" width="128" height="128">
+            <h3>Sport earbuds with wing tips</h3>
             <span class="badge full">Full support</span>
             <ul><li>Connects when you press play</li><li>Pauses when both buds come out</li><li>Battery level</li></ul>
           </article>
           <article class="device">
-            <img src="devices/airpodspro.svg" alt="" width="128" height="128">
-            <h3>AirPods Pro &amp; AirPods</h3>
+            <img src="devices/stem.svg" alt="" width="128" height="128">
+            <h3>Stem earbuds</h3>
             <span class="badge beta">Beta</span>
             <ul><li>Connects when you press play</li><li>Pauses when both buds come out</li><li>Battery level</li></ul>
           </article>
           <article class="device">
             <img src="devices/headphones.png" alt="" width="128" height="128">
-            <h3>More Beats</h3>
+            <h3>More models</h3>
             <span class="badge basic">Beta</span>
-            <ul><li>Studio Buds, Powerbeats Pro</li><li>Studio Pro, Studio3, Solo Pro</li><li>Wear detection where the model has it</li></ul>
+            <ul><li>Other earbuds and headphones that share the same signals</li><li>Connects when you press play</li><li>Wear detection where the model has it</li></ul>
           </article>
         </div>
-        <p class="fine-note"><strong>Full support</strong> is tested on real hardware every release. <strong>Beta</strong> models use the same Bluetooth signals and are still being tested. Other Bluetooth headphones keep working through Windows as usual; Seemless just doesn't manage them.</p>
+        <p class="fine-note"><strong>Not sure yours work?</strong> Install Seemless: its welcome tour lists every compatible device paired with your PC. <strong>Full support</strong> is tested on real hardware every release; <strong>beta</strong> models use the same Bluetooth signals and are still being tested. Other Bluetooth headphones keep working through Windows as usual; Seemless just doesn't manage them.</p>
       </div>
     </section>
 
@@ -97,14 +97,14 @@
       <div class="grid">
         <article>
           <h3>Connects when you press play</h3>
-          <p>Start a video or a song and your headphones move to the PC, even when your iPhone had them. Notification sounds never pull them over.</p>
+          <p>Start a video or a song and your headphones move to the PC, even when your phone had them. Notification sounds never pull them over.</p>
         </article>
         <article>
           <h3>Pauses when you take them off</h3>
           <p>The sound fades out, your video pauses, and the laptop speakers take over. Put them back on and it fades back in where you left off.</p>
         </article>
         <article>
-          <h3>Hands them back to your iPhone</h3>
+          <h3>Hands them back to your phone</h3>
           <p>When your phone takes them back, Seemless lets go cleanly. Nothing starts blaring from the laptop speakers.</p>
         </article>
         <article>
@@ -135,7 +135,7 @@
         </li>
         <li>
           <h3>Follow the welcome tour</h3>
-          <p>A short walkthrough shows what Seemless does and lists your paired AirPods and Beats. Choose yours, pick how it should behave, and press play. Afterwards it lives in the system tray: double-click its icon to change anything.</p>
+          <p>A short walkthrough shows what Seemless does and lists the compatible headphones paired with your PC. Choose yours, pick how it should behave, and press play. Afterwards it lives in the system tray: double-click its icon to change anything.</p>
         </li>
       </ol>
 
@@ -143,7 +143,7 @@
         <div class="keys"><kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>A</kbd></div>
         <div>
           <h3>Connect with a shortcut</h3>
-          <p>Press <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>A</kbd> anywhere to bring your headphones to this PC, even when your iPhone has them. Prefer to stay in control? In settings, choose <em>Only with the shortcut Ctrl+Alt+A</em> and Seemless connects only when you press it, never on its own.</p>
+          <p>Press <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>A</kbd> anywhere to bring your headphones to this PC, even when your phone has them. Prefer to stay in control? In settings, choose <em>Only with the shortcut Ctrl+Alt+A</em> and Seemless connects only when you press it, never on its own.</p>
         </div>
       </div>
     </section>
@@ -152,7 +152,7 @@
       <h2>Questions</h2>
       <details>
         <summary>Which headphones work?</summary>
-        <p>AirPods Max and Beats Fit Pro have full support. AirPods Pro, AirPods and other Beats are in beta: see <a href="#devices">supported devices</a>. Seemless lists the ones paired with your PC and you choose which one it manages; you can switch any time in settings.</p>
+        <p>Popular wireless earbuds and headphones that announce their status over Bluetooth: over-ear headphones and wing-tip sport earbuds have full support, and stem earbuds and more models are in beta (see <a href="#devices">supported devices</a>). The quickest way to know is to install it: the welcome tour lists every compatible device paired with your PC, and you choose which one it manages.</p>
       </details>
       <details>
         <summary>Can I connect only when I want to?</summary>
@@ -187,8 +187,8 @@
 
   <footer>
     <p><a href="https://github.com/Zach812/seemless-releases/releases">Releases</a> · <span id="footer-version">Seemless</span></p>
-    <p class="fine">AirPods, AirPods Pro, AirPods Max, iPhone, Beats, Beats Fit Pro, Powerbeats and Beats Studio are trademarks of Apple Inc., registered in the U.S. and other countries. Seemless is an independent app and is not affiliated with, sponsored or endorsed by Apple Inc. Product names are used only to describe compatibility; the pictures are original illustrations, not product photos.</p>
-    <p class="fine">Headphones illustration: <a href="https://www.freepik.com">Freepik</a> · <a href="https://thenounproject.com/icon/4097161/">airpods pro</a> by Vicons Design from Noun Project</p>
+    <p class="fine">Seemless is an independent app. It is not affiliated with, sponsored or endorsed by any headphone or phone maker; all trademarks belong to their owners. The pictures are original illustrations, not product photos.</p>
+    <p class="fine">Headphones illustration: <a href="https://www.freepik.com">Freepik</a> · Earbuds icon by Vicons Design from <a href="https://thenounproject.com/icon/4097161/">Noun Project</a></p>
   </footer>
 </body>
 </html>
