@@ -165,7 +165,7 @@ section.devices { max-width: none; background: var(--bg-soft); }
 .devices .wrap { max-width: 1024px; margin: 0 auto; }
 .devices h2 { font-size: clamp(30px, 4.4vw, 48px); margin-bottom: 16px; }
 .section-lede { color: var(--muted); font-size: clamp(17px, 1.8vw, 19px); max-width: 40em; margin-bottom: clamp(32px, 5vw, 48px); }
-.device-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+.device-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .device-grid > * { min-width: 0; }
 .device { background: var(--card); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); text-align: center; }
 .device img { width: 128px; height: 128px; object-fit: contain; margin: 0 auto 14px; display: block; }
@@ -181,8 +181,7 @@ section.devices { max-width: none; background: var(--bg-soft); }
   .badge.full { color: #30d158; }
   .device img { background: #fff; border-radius: 24px; padding: 10px; }
 }
-@media (max-width: 1100px) { .device-grid { grid-template-columns: repeat(3, 1fr); } }
-@media (max-width: 760px) { .device-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 960px) { .device-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 520px) { .device-grid { grid-template-columns: 1fr; } }
 
 /* ---------- small screens ---------- */
