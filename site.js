@@ -18,7 +18,7 @@
       var setup = (release.assets || []).filter(function (a) { return a.name === "Seemless-Setup.exe"; })[0];
       if (!version || !setup) return;
       var mb = (setup.size / 1048576).toFixed(1);
-      setText("release-meta", "Version " + version + " · " + mb + " MB · Free");
+      setText("release-meta", "Invite only · Version " + version + " · " + mb + " MB · Free");
       setText("footer-version", "Seemless " + version);
       // GitHub publishes each file's SHA-256 as "sha256:<hex>"
       if (typeof setup.digest === "string" && setup.digest.indexOf("sha256:") === 0) {
