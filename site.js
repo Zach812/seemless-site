@@ -37,17 +37,21 @@
   var toast = document.getElementById("demo-toast");
   if (!toast) return;
   var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // each notification shows a different kind of device: [picture, title, text]
   var steps = [
-    ["Headphones · 90–99%", "Connected"],
-    ["Headphones · 90–99%", "Paused"],
-    ["Headphones · 90–99%", "Resumed"],
-    ["Headphones", "Moved to another device"]
+    ["devices/overear.png?v=2622b185", "Headphones · 90–99%", "Connected"],
+    ["devices/stem.png?v=dd690c09", "Earbuds · 70–79%", "Paused"],
+    ["devices/sport.png?v=5a9be5dc", "Sport earbuds · 80–89%", "Resumed"],
+    ["devices/headphones.png?v=24e04e25", "Headphones · 60–69%", "Moved to another device"]
   ];
+  var icon = document.getElementById("demo-icon");
+  steps.forEach(function (s) { new Image().src = s[0]; });   // load the pictures before they're shown
   var i = 0;
 
   function show() {
-    setText("demo-title", steps[i][0]);
-    setText("demo-text", steps[i][1]);
+    if (icon) icon.src = steps[i][0];
+    setText("demo-title", steps[i][1]);
+    setText("demo-text", steps[i][2]);
     if (still) return;
     toast.classList.remove("hide");
     void toast.offsetWidth;           // restart the animation
