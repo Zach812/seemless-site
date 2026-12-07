@@ -42,6 +42,7 @@
     ["devices/overear.png?v=2622b185", "Headphones · 90–99%", "Connected"],
     ["devices/stem.png?v=dd690c09", "Earbuds · 70–79%", "Paused"],
     ["devices/sport.png?v=5a9be5dc", "Sport earbuds · 80–89%", "Resumed"],
+    ["devices/earbuds.png?v=6976410d", "Earbuds · 50–59%", "Connected"],
     ["devices/headphones.png?v=24e04e25", "Headphones · 60–69%", "Moved to another device"]
   ];
   var icon = document.getElementById("demo-icon");
